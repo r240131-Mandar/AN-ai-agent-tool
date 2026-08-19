@@ -1,0 +1,6 @@
+{
+  "name": "SmartTool AI Agent",
+  "description": "An intelligent full-stack AI agent with autonomous tool routing and secure Firebase-backed user authentication and appointment booking management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
